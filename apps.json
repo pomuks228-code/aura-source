@@ -1,0 +1,54 @@
+{
+    "name":  "Aura",
+    "identifier":  "com.pomuks228.aura.source",
+    "sourceURL":  "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/apps.json",
+    "subtitle":  "Нативный iOS-клиент Aura",
+    "description":  "Источник приложения Aura — локального liquid-glass мессенджера с нативным клиентом для iOS.",
+    "iconURL":  "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/icon.png",
+    "headerURL":  "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/icon.png",
+    "website":  "https://github.com/pomuks228-code/aura-messenger",
+    "tintColor":  "#4F8CFF",
+    "featuredApps":  [
+                         "com.aura.messenger"
+                     ],
+    "apps":  [
+                 {
+                     "name":  "Aura",
+                     "bundleIdentifier":  "com.aura.messenger",
+                     "developerName":  "Aura",
+                     "subtitle":  "Локальный liquid-glass мессенджер",
+                     "localizedDescription":  "Aura — локальный мессенджер с liquid-glass интерфейсом. Сервер работает на вашем компьютере, iPhone подключается по Wi-Fi.\n\nВозможности:\n• вход и пошаговая регистрация\n• 8 акцентных тем и 8 иконок профиля\n• канал Broadcast\n• эмодзи из SVG, картинок и видео с окрашиванием в тему\n• живая доставка сообщений через SSE\n\nПеред запуском укажите адрес сервера на экране входа, например http://192.168.1.102:3000. Телефон и компьютер должны быть в одной сети.\n\nСборка неподписанная: AltStore/SideStore подпишут её вашим Apple ID.",
+                     "iconURL":  "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/icon.png",
+                     "tintColor":  "#4F8CFF",
+                     "category":  "social",
+                     "appPermissions":  {
+                                            "entitlements":  [
+
+                                                             ],
+                                            "privacy":  {
+                                                            "NSLocalNetworkUsageDescription":  "Aura подключается к вашему серверу в локальной сети Wi-Fi."
+                                                        }
+                                        },
+                     "versions":  [
+                                      {
+                                          "version":  "1.0.0",
+                                          "buildVersion":  "1",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "Первая тестовая сборка: вход, регистрация, темы, Broadcast, SSE и медиа-эмодзи.",
+                                          "downloadURL":  "https://github.com/pomuks228-code/aura-source/releases/download/v1.0.0/Aura-1.0.0.ipa",
+                                          "size":  650350,
+                                          "minOSVersion":  "16.0"
+                                      }
+                                  ],
+                     "version":  "1.0.0",
+                     "versionDate":  "2026-12-06",
+                     "versionDescription":  "Первая тестовая сборка Aura.",
+                     "downloadURL":  "https://github.com/pomuks228-code/aura-source/releases/download/v1.0.0/Aura-1.0.0.ipa",
+                     "size":  650350,
+                     "minOSVersion":  "16.0"
+                 }
+             ],
+    "news":  [
+
+             ]
+}
