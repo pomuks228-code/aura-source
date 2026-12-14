@@ -2,20 +2,53 @@
   "name": "Aura Chat",
   "identifier": "com.pomuks228.aura.source",
   "sourceURL": "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/apps.json",
-  "subtitle": "Нативный чат с локальной нейросетью Ollama",
-  "description": "Источник приложения Aura Chat — нативного iPhone-чата с локальной нейросетью Ollama на вашем ПК.",
+  "subtitle": "Нативные чаты с локальной нейросетью Ollama",
+  "description": "Источник приложений для нативного iPhone-чата с локальной нейросетью Ollama на вашем ПК: Aura Chat и ChatList.",
   "iconURL": "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/icon.png",
   "headerURL": "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/icon.png",
   "website": "https://github.com/pomuks228-code/aura-messenger",
   "tintColor": "#4F8CFF",
-  "featuredApps": ["com.aura.messenger"],
+  "featuredApps": ["com.pomuks228.chatlist", "com.aura.messenger"],
   "apps": [
+    {
+      "name": "ChatList",
+      "bundleIdentifier": "com.pomuks228.chatlist",
+      "developerName": "Aura",
+      "subtitle": "Один чат с нейросетью на вашем ПК",
+      "localizedDescription": "ChatList — нативное приложение для чата с локальной нейросетью Ollama. Сервер работает на вашем компьютере, iPhone подключается по Wi-Fi.\n\nВозможности:\n• один чат с потоковым ответом\n• поиск в интернете по кнопке «Поиск»\n• режим размышления по кнопке «Думать»\n• выбор модели (по умолчанию gemma2:2b)\n• сохранение истории и настроек\n\nПеред запуском на ПК выполните `node ollama-chat.js`, затем в приложении укажите адрес сервера, например http://192.168.1.100:3210. Телефон и компьютер должны быть в одной сети.\n\nСборка неподписанная: AltStore/SideStore подпишут её вашим Apple ID.",
+      "iconURL": "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/icon.png",
+      "tintColor": "#4F8CFF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "ChatList подключается к серверу Ollama в вашей локальной сети Wi-Fi."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-14",
+          "localizedDescription": "Первая версия: нативный чат с локальной нейросетью Ollama, потоковые ответы, поиск в интернете и режим размышления.",
+          "downloadURL": "https://github.com/pomuks228-code/aura-source/releases/download/chatlist-1.0.0/ChatList-1.0.0.ipa",
+          "size": 256431,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-14",
+      "versionDescription": "Нативный чат с локальной нейросетью Ollama: стриминг, поиск, размышление.",
+      "downloadURL": "https://github.com/pomuks228-code/aura-source/releases/download/chatlist-1.0.0/ChatList-1.0.0.ipa",
+      "size": 256431,
+      "minOSVersion": "16.0"
+    },
     {
       "name": "Aura Chat",
       "bundleIdentifier": "com.aura.messenger",
       "developerName": "Aura",
       "subtitle": "Один чат с нейросетью на вашем ПК",
-      "localizedDescription": "Aura Chat — нативный чат с локальной нейросетью Ollama. Сервер работает на вашем компьютере, iPhone подключается по Wi-Fi.\n\nВозможности:\n• один чат с потоковым ответом\n• поиск в интернете (DuckDuckGo) по кнопке «Поиск»\n• режим размышления по кнопке «Думать»\n• выбор модели и быстрые модели Qwen2.5\n• сохранение истории и настроек\n\nПеред запуском на ПК выполните `node ollama-chat.js`, затем в приложении укажите адрес сервера, например http://192.168.1.100:3210. Телефон и компьютер должны быть в одной сети.\n\nСборка неподписанная: AltStore/SideStore подпишут её вашим Apple ID.",
+      "localizedDescription": "Aura Chat — нативный чат с локальной нейросетью Ollama. Сервер работает на вашем компьютере, iPhone подключается по Wi-Fi.\n\nВозможности:\n• один чат с потоковым ответом\n• поиск в интернете по кнопке «Поиск»\n• режим размышления по кнопке «Думать»\n• выбор модели и быстрые модели Qwen2.5\n• сохранение истории и настроек\n\nПеред запуском на ПК выполните `node ollama-chat.js`, затем в приложении укажите адрес сервера, например http://192.168.1.100:3210. Телефон и компьютер должны быть в одной сети.\n\nСборка неподписанная: AltStore/SideStore подпишут её вашим Apple ID.",
       "iconURL": "https://raw.githubusercontent.com/pomuks228-code/aura-source/main/icon.png",
       "tintColor": "#4F8CFF",
       "category": "utilities",
@@ -30,7 +63,7 @@
           "version": "2.0.0",
           "buildVersion": "2",
           "date": "2026-12-14",
-          "localizedDescription": "Новое приложение: нативный чат с локальной нейросетью Ollama, потоковые ответы, поиск в интернете и режим размышления.",
+          "localizedDescription": "Нативный чат с локальной нейросетью Ollama: потоковые ответы, поиск в интернете и режим размышления.",
           "downloadURL": "https://github.com/pomuks228-code/aura-source/releases/download/v2.0.0/Aura-2.0.0.ipa",
           "size": 365384,
           "minOSVersion": "16.0"
